@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>哈佛大學最佳抗衰動作</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="viewer">
+        <div class="image-wrap">
+          <img id="slideImage" alt="" />
+        </div>
+
+        <div class="control-bar">
+          <button id="prevBtn" class="icon-btn" type="button" aria-label="上一張">
+            <span aria-hidden="true">‹</span>
+          </button>
+
+          <div class="status">
+            <p id="slideLabel"></p>
+            <strong id="timerDisplay">準備開始</strong>
+          </div>
+
+          <button id="nextBtn" class="icon-btn" type="button" aria-label="下一張">
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+
+        <div class="actions">
+          <button id="speakBtn" class="secondary" type="button">唸口白</button>
+          <button id="startBtn" class="primary" type="button">開始倒數</button>
+          <button id="pauseBtn" class="secondary" type="button">暫停</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
